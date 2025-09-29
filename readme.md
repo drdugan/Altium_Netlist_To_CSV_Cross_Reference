@@ -54,13 +54,18 @@ The easiest way I found to compare J1 and J2 connections, as well as system reso
    ```
 
 4. This generates a folder named /net_to_csv_output where all of the outputs end up. The csv files have the following columns: 
+
    **Schematic Node Name** - Name of the schematic node from the Altium net list export
+
    **Schematic Node Pin** - Schematic node pin from the Altium net list export
+
    **Label** - Schematic node label from the Altium net list export
+
    **Device** - Manually entered device that the signal comes from or goes to in firmware.  Teensy or IO Expander
+
    **Net ID Pin** - Pin that firmware uses to control the net. 
 
-5. If you are doing this for the first time for a new board, you need to go down past the J1 and J2 entries and manually enter the device and the arduino pin mapping value for the pin.  
+6. If you are doing this for the first time for a new board, you need to go down past the J1 and J2 entries and manually enter the device and the arduino pin mapping value for the pin.  
    ```J2,108,T36-STP1-STBY_,,
    /*
    Command for processor C3: 
@@ -83,9 +88,9 @@ The easiest way I found to compare J1 and J2 connections, as well as system reso
    U27,5,IOX1-5,IOX1,4
    ```
 
-6. Once those are filled in, run ```add_resources_to_b2b.py```. This script runs through all of the labels and if a J1 or J2 board to board connector label matches another label that has a Device or a NetID Pin value, it adds those values to the corresponding J1 or J2 pin. 
+7. Once those are filled in, run ```add_resources_to_b2b.py```. This script runs through all of the labels and if a J1 or J2 board to board connector label matches another label that has a Device or a NetID Pin value, it adds those values to the corresponding J1 or J2 pin. 
 
-7. Run ```cross_reference_all_boards.py``` this compares all board files and generates a Cross_Refernce.xlsx file that highlights any conflicts between board revs. The "Schematic Node" values are included for a reference, but they aren't very important when looking for conflicts. 
+8. Run ```cross_reference_all_boards.py``` this compares all board files and generates a Cross_Refernce.xlsx file that highlights any conflicts between board revs. The "Schematic Node" values are included for a reference, but they aren't very important when looking for conflicts. 
 
 ## Cross Reference Files:
 
