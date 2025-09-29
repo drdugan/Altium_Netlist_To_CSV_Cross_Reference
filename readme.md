@@ -94,7 +94,8 @@ The easiest way I found to compare J1 and J2 connections, as well as system reso
 
 ## Cross Reference Files:
 
-### B2B_Connector_Cross_Ref  *(CSV: Board_To_Board_Connector_Revision_Cross_Reference.csv)*
+### B2B_Connector_Cross_Ref  
+(CSV: Board_To_Board_Connector_Revision_Cross_Reference.csv)
 
 **Purpose**
  Side-by-side view of J1/J2 pins across all boards/revs. Lets you see, per connector pin, what each board calls it (**Label**), which **Device** it connects to (e.g., `T36`, `IOX0`, `IOX1`), and which **Net ID Pin** firmware uses (`D0`, `D34`, `A10`, numeric, etc).
