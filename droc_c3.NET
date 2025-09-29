@@ -1,0 +1,477 @@
+PARTS LIST
+
+4.7uF             CAP_0603        C1
+47UF              C1608NP01H220J080AAC2
+0.1uF             CAPC1005X55N    C3
+0.1uF             CAPC1005X55N    C4
+0.1uF             CAPC1005X55N    C5
+0.1uF             CAPC1005X55N    C6
+100uF             EXV-9H_KEM      C7
+10uF              C0603C473J1RACTUC8
+10uF              C0603C473J1RACTUC9
+1uF               c0402           C10
+1uF               c0402           C11
+100uF             EXV-9H_KEM      C12
+1uF               c0402           C13
+10uF              C0603C473J1RACTUC14
+10uF              C0603C473J1RACTUC15
+100pF             CAPC1005X55N    C16
+4.7uF             CAP_0603        C17
+0.01uF            C1608X7R2A103M080AAC18
+2.2uF             CGA3E3X5R1A225M080ABC19
+10uF              C0603C473J1RACTUC20
+0.1uF             CAPC1005X55N    C21
+2.2uF             CGA3E3X5R1A225M080ABC22
+2.2uF             CGA3E3X5R1A225M080ABC23
+10uF              C0603C473J1RACTUC24
+0.1uF             CAPC1005X55N    C25
+10uF              C0603C473J1RACTUC26
+0.1uF             CAPC1005X55N    C27
+22uF              C0805           C28
+22uF              C0805           C29
+22uF              C0805           C30
+0.1uF             CAPC1005X55N    C31
+0.01uF            C1608X7R2A103M080AAC32
+0.1uF             C0805           C33
+47UF              RC0805FR-0747RL C34
+1uF               c0402           C35
+0.1uF             CAPC1005X55N    C36
+2x56-POS          ESQT-128-02-G-D-530-LOW-BOTJ1
+2x56-POS          ESQT-128-02-G-D-530-HIGH-BOTJ2
+2-POS             SSQ-102-04-G-S  J3
+2-POS             CONN_502352-0200_MOLJ4
+2-POS             CONN_502352-0200_MOLJ5
+2-POS             CONN_502352-0200_MOLJ6
+2-POS             CONN_502352-0200_MOLJ7
+2-POS             CONN_502352-0200_MOLJ8
+3-POS             CONN_5023520300_MOLJ9
+3-POS             CONN_5023520300_MOLJ10
+3-POS             CONN_5023520300_MOLJ11
+2-POS             CONN_502352-0200_MOLJ12
+74404052033       IND_WE-LQS_5020_WREL1
+60V, 265mA        BSN20BKR        Q1
+60V, 265mA        BSN20BKR        Q2
+BUK6D230-80EX     DFN2020MD-6_SOT1220_NEX-LQ3
+BUK6D230-80EX     DFN2020MD-6_SOT1220_NEX-LQ4
+1.4K              R0402           R2
+1.4K              R0402           R3
+33                RES0603R        R4
+10K               R0402           R5
+100K              RES0603R        R6
+25mOhm            ERJ-8CWFR020V   R7
+100.00K           ERA-6APB104V    R8
+100K              RES0603R        R9
+7.15K             ERA-6APB104V    R10
+15K               R0402           R11
+165K              RES0603R        R12
+0                 R0402           R13
+9.53K             CRCW06031M00FKEAR14
+51.1K             RES0603R        R15
+20.0K             CRCW06031M00FKEAR16
+0.5 OHM           R1206           R17
+0.5 OHM           R1206           R18
+100K              RES0603R        R19
+100K              RES0603R        R20
+0.5 OHM           R1206           R21
+0.5 OHM           R1206           R22
+0.5 OHM           R1206           R23
+100K              RES0603R        R24
+100K              RES0603R        R25
+100K              RES0603R        R26
+100K              RES0603R        R27
+10K               R0402           R28
+510 OHM           ERA-6APB104V    R31
+510 OHM           ERA-6APB104V    R32
+510 OHM           ERA-6APB104V    R33
+0                 R0402           R37
+0                 R0402           R38
+0                 R0402           R39
+0                 R0402           R40
+10K               R0402           R41
+20.0K             CRCW06031M00FKEAR42
+20.0K             CRCW06031M00FKEAR43
+20.0K             CRCW06031M00FKEAR44
+20.0K             CRCW06031M00FKEAR45
+10K               R0402           R46
+10K               R0402           R47
+0.5 OHM           R1206           R48
+0.02              ERJ-8CWFR020V   R49
+=Value                            U1
+SW SPDT           TPS22860DBVR    U2
+GPIO              SX1509BIULTRT   U3
+SN74LVC1G07DCKR   SOT65P210X110-5NU4
+TPS552882RPMR     RPM0026A-MFG    U5
+DRV8848PWPR       DRV8848PWP      U6
+DRV8848PWPR       DRV8848PWP      U7
+DRV8848PWPR       DRV8848PWP      U8
+ADC               ADS1015IDGST    U9
+CURRENT MON       ZXCT1086E5TA    U10
+HIGH SIDE SW      AP2280-1FMG-7   U11
+EOS
+NET LIST
+
+NODENAME VTRIG-ON         $
+    J1        50
+NODENAME VREF-DRV8848-3   $
+    C23        2  U8        11  U8        14
+NODENAME VREF-DRV8848-2   $
+    C22        2  U7        11  U7        14
+NODENAME VREF-DRV8848-1   $
+    C19        2  U6        11  U6        14
+NODENAME VFRAM-ON         $
+    J2        65
+NODENAME VBATT-ON         $
+    J1         9
+NODENAME TRIGGER-OUT      $
+    J1        23
+NODENAME TPS552882-SW2    $
+    C6         2  L1         1  U5        21  U5        25
+NODENAME TPS552882-SW1    $
+    C5         2  L1         2  Q3         1  Q3         2  Q3         5  Q3         6  Q3         7  Q4         4  Q4         8  U5        23
+NODENAME TPS552882-ISP    $
+    C12        1  C13        1  C14        1  C15        1  R7         1  U5        11  U5        12  U5        26
+NODENAME TPS552882-DR1L   $
+    Q3         3  U5         1
+NODENAME TPS552882-DR1H   $
+    Q4         3  U5         2
+NODENAME T\3\6\-\S\T\P\2\-\F\L\A\G\$
+    J2        90
+NODENAME T\3\6\-\S\T\P\1\-\S\T\B\Y\$
+    J2       108
+NODENAME T\3\6\-\S\T\P\1\-\F\L\A\G\$
+    J2       104
+NODENAME T\3\6\-\S\T\P\1\-\B\U\S\Y\$
+    J2       106
+NODENAME T\3\6\-\S\P\I\2\-\C\S\$
+    J2       109
+NODENAME T\3\6\-\S\P\I\0\-\C\S\$
+    J2       101
+NODENAME T\3\6\-\I\O\X\-\I\N\T\R\$
+    J1         7  U4         4
+NODENAME T36-VIOX-ON      $
+    J1        54  U2         6
+NODENAME T36-VBATT-MON    $
+    J1         3
+NODENAME T36-UART-TX6     $
+    J2        59
+NODENAME T36-UART-TX5     $
+    J1        29
+NODENAME T36-UART-TX4     $
+    J1        49
+NODENAME T36-UART-TX3     $
+    J1        45
+NODENAME T36-UART-TX1     $
+    J1        35
+NODENAME T36-UART-RX6     $
+    J2        61
+NODENAME T36-UART-RX5     $
+    J1         2
+NODENAME T36-UART-RX4     $
+    J1        47
+NODENAME T36-UART-RX3     $
+    J1        43
+NODENAME T36-UART-RX1     $
+    J1        33
+NODENAME T36-TRIGGER-CLR  $
+    J1        24
+NODENAME T36-SUPR-INDEX2  $
+    J2        74
+NODENAME T36-SUPR-INDEX   $
+    J1        39
+NODENAME T36-SUPR-B-CHAN  $
+    J1        30
+NODENAME T36-SUPR-A-CHAN  $
+    J1        28
+NODENAME T36-STP2-ISENSE  $
+    J2        72
+NODENAME T36-STP1-ISENSE  $
+    J1        20
+NODENAME T36-SPI2-SCK     $
+    J2       103
+NODENAME T36-SPI2-MOSI    $
+    J2       107
+NODENAME T36-SPI2-MISO    $
+    J2       105
+NODENAME T36-SPI0-SCK     $
+    J2        95
+NODENAME T36-SPI0-MOSI    $
+    J2        99
+NODENAME T36-SPI0-MISO    $
+    J2        97
+NODENAME T36-RS485-ON     $
+    J1        37
+NODENAME T36-P15-A1       $
+    J1        51
+NODENAME T36-P14-A0       $
+    J1        53
+NODENAME T36-OWD          $
+    J2        80
+NODENAME T36-IBATT-MON    $
+    J1         5
+NODENAME T36-I2C3-SDA     $
+    J2        79  Q1         3
+NODENAME T36-I2C3-SCL     $
+    J2        81  Q2         3
+NODENAME T36-I2C2-SDA     $
+    J2        83
+NODENAME T36-I2C2-SCL     $
+    J2        85
+NODENAME T36-I2C1-SDA     $
+    J2        87
+NODENAME T36-I2C1-SCL     $
+    J2        89
+NODENAME T36-I2C0-SDA     $
+    J2        91
+NODENAME T36-I2C0-SCL     $
+    J2        93
+NODENAME T36-FLOW-IN2     $
+    J1        26
+NODENAME T36-FLOW-IN      $
+    J1        22
+NODENAME T36-DROC-B-PWM-  $
+    J2        76  U6        10  U7        10  U8        10
+NODENAME T36-DROC-B-PWM+  $
+    J2        78  U6         9  U7         9  U8         9
+NODENAME T36-DROC-A-PWM-  $
+    J2        92  R47        2  U6        15  U7        15  U8        15
+NODENAME T36-DROC-A-PWM+  $
+    J2        94  R46        2  U6        16  U7        16  U8        16
+NODENAME T36-3V3          $
+    C2         1  J1        27  U2         4  U2         5
+NODENAME T36-3PH-SPD-FDBK2$
+    J2        88
+NODENAME T36-3PH-SPD-FDBK $
+    J2        62
+NODENAME T36-3PH-SPD-CTRL2$
+    J2       100
+NODENAME T36-3PH-SPD-CTRL $
+    J2       102
+NODENAME T36-3PH-IPUMP-FDBK2$
+    J2        86
+NODENAME T36-3PH-IPUMP-FDBK$
+    J2        98
+NODENAME STP2-ENABLE      $
+    J2        69
+NODENAME STP1-ENABLE      $
+    J2        73
+NODENAME SPARE-IOX13      $
+    U3        13
+NODENAME SLAVE-I2C3-SDA   $
+    Q1         2  R2         1  U3        24  U9         9
+NODENAME SLAVE-I2C3-SCL   $
+    Q2         2  R3         1  U3        25  U9        10
+NODENAME SC-VOUT          $
+    J1        32
+NODENAME RST/             $
+    R5         1  U3        23
+NODENAME PUMP-NSLEEP      $
+    R20        2  U3        19  U6         1
+NODENAME PUMP-NFAULT      $
+    R19        2  U3        20  U6         8
+NODENAME PUMP2-           $
+    J7         2  U6         4
+NODENAME PUMP2+           $
+    J7         1  U6         2
+NODENAME PUMP1-           $
+    J4         2  U6         5
+NODENAME PUMP1+           $
+    J4         1  U6         7
+NODENAME NetR16-2         $
+    R16        2  U5        16
+NODENAME NetR12-2         $
+    R12        2  U5        17
+NODENAME NetR7-2          $
+    R7         2  R8         2  R49        1  U5        13  U10        3
+NODENAME NetR4-1          $
+    R4         1  U10        1
+NODENAME NetC18-1         $
+    C18        1  R11        1
+NODENAME NetC16-1         $
+    C16        1  R11        2  U5        18
+NODENAME NetC6-1          $
+    C6         1  U5        20
+NODENAME NetC5-1          $
+    C5         1  U5        22
+NODENAME MOTORV-FB        $
+    R8         1  R10        2  U5        14
+NODENAME MOTOR-SUPPLY     $
+    C20        1  C21        1  C24        1  C25        1  C26        1  C27        1  R49        2  U6        12  U7        12  U8        12  U10        4
+NODENAME MODE             $
+    R15        2  U5        15
+NODENAME J10-SPWR-ON      $
+    J1        42
+NODENAME J9-SPWR-ON       $
+    J1        40
+NODENAME J8-SPWR-ON       $
+    J1        38
+NODENAME IOX-SPARE-15     $
+    U3        22
+NODENAME IOX-SPARE-14     $
+    U3        21
+NODENAME IOX-SPARE-11     $
+    U3        16
+NODENAME IOX-SPARE-10     $
+    U3        15
+NODENAME IOX-SPARE-5      $
+    U3         6
+NODENAME IOX-SPARE-1      $
+    U3        28
+NODENAME IOX1-11          $
+    J1        10
+NODENAME IOX1-10          $
+    J2        84
+NODENAME IOX1-9           $
+    J2        67
+NODENAME IOX1-8           $
+    J1        52
+NODENAME IOX1-7           $
+    J1        41
+NODENAME IOX1-6           $
+    J2        96
+NODENAME IOX1-5           $
+    J2        57
+NODENAME IOX1-4           $
+    J2        56
+NODENAME INT/             $
+    R28        1  U3         9  U4         2
+NODENAME IMOTOR           $
+    C33        1  R4         2  R40        2
+NODENAME HOPPER1-         $
+    J12        2  U8         5
+NODENAME HOPPER1+         $
+    J12        1  U8         7
+NODENAME HALL-SENSE-ON    $
+    R6         2  U3         8  U11        4
+NODENAME HALL3-5V         $
+    J11        3  R33        1
+NODENAME HALL3            $
+    C30        1  R33        2  R39        2
+NODENAME HALL2-5V         $
+    J10        3  R32        1
+NODENAME HALL2            $
+    C29        1  R32        2  R37        2
+NODENAME HALL1-5V         $
+    J9         3  R31        1
+NODENAME HALL1            $
+    C28        1  R31        2  R38        2
+NODENAME GND              $
+    C1         2  C2         2  C3         2  C4         2  C7         2  C8         2  C9         2  C10        2  C11        2  C12        2  C13        2  C14        2  C15        2  C16        2  C17        2  C18        2  C19        1  C20        2  C21        2  C22        1  C23        1  C24        2  C25        2  C26        2  C27        2  C28        2  C29        2  C30        2  C31        2  C32        2  C33        2  C34        2  C35        2  C36        2  J1         1  J2       110  J3         1  J9         2  J10        2  J11        2  Q3         4  Q3         8  R6         1  R9         1  R10        1  R12        1  R13        1  R14        1  R15        1  R16        1  R17        2  R18        2  R21        2  R22        2  R23        2  R42        1  R43        1  R44        1  R45        1  R46        1  R47        1  R48        2  U2         2  U3         3  U3        17  U3        26  U3        29  U4         3  U5         9  U5        10  U5        24  U6        13  U6        17  U7        13  U7        17  U8        13  U8        17  U9         1  U9         3  U10        2  U11        2  U11        7
+NODENAME FSW              $
+    R14        2  U5         8
+NODENAME FSV-ENABLE2      $
+    J1         4
+NODENAME FSV-ENABLE       $
+    J2        71
+NODENAME ENA-MOTOR-V      $
+    C32        1  R9         2  U3        14  U5         4  U10        5
+NODENAME DITH-SYNC        $
+    R13        2  U5         7
+NODENAME D-USB0_N         $
+    J2        58
+NODENAME D-USB0           $
+    J2        60
+NODENAME CMOTOR3-         $
+    J6         2  U8         4
+NODENAME CMOTOR3+         $
+    J6         1  U8         2
+NODENAME CMOTOR2-NSLEEP   $
+    R27        2  U3         2  U8         1
+NODENAME CMOTOR2-NFAULT   $
+    R26        2  U3         1  U8         8
+NODENAME CMOTOR2-         $
+    J8         2  U7         5
+NODENAME CMOTOR2+         $
+    J8         1  U7         7
+NODENAME CMOTOR1-NSLEEP   $
+    R25        2  U3         5  U7         1
+NODENAME CMOTOR1-NFAULT   $
+    R24        2  U3         7  U7         8
+NODENAME CMOTOR1-         $
+    J5         2  U7         4
+NODENAME CMOTOR1+         $
+    J5         1  U7         2
+NODENAME biSEN-DRV8848-3  $
+    R48        1  U8         6
+NODENAME biSEN-DRV8848-2  $
+    R23        1  U7         6
+NODENAME biSEN-DRV8848-1  $
+    R18        1  U6         6
+NODENAME B\U\S\-\A\C\T\I\V\E\$
+    J1        31
+NODENAME aiSEN-DRV8848-3  $
+    R22        1  U8         3
+NODENAME aiSEN-DRV8848-2  $
+    R21        1  U7         3
+NODENAME aiSEN-DRV8848-1  $
+    R17        1  U6         3
+NODENAME AIN7             $
+    J2        64
+NODENAME AIN6             $
+    J2        66
+NODENAME AIN5             $
+    J2        68
+NODENAME AIN4             $
+    J2        70
+NODENAME AIN3R            $
+    R40        1  R45        2  U9         7
+NODENAME AIN2R            $
+    R39        1  R44        2  U9         6
+NODENAME AIN1R            $
+    R38        1  R43        2  U9         5
+NODENAME AIN0R            $
+    R37        1  R42        2  U9         4
+NODENAME ADC-ALERT1       $
+    R41        1  U3        27  U9         2
+NODENAME A328-PD7         $
+    J1        34
+NODENAME A328-PC5         $
+    J1        48
+NODENAME A328-PC4         $
+    J1        46
+NODENAME A328-PB7         $
+    J1        55
+NODENAME A328-PB1         $
+    J1        36
+NODENAME +VIOX-DROC       $
+    C1         1  C3         1  C4         1  Q1         1  Q2         1  R2         2  R3         2  R5         2  R19        1  R20        1  R24        1  R25        1  R26        1  R27        1  R28        2  U2         1  U3         4  U3        10  U3        12  U3        18  U4         5
+NODENAME +VIOX            $
+    J1        21
+NODENAME +VHALL           $
+    C35        1  C36        1  J9         1  J10        1  J11        1  U11        1  U11        3
+NODENAME +VBATT-ACTIVE    $
+    C7         1  C8         1  C9         1  C10        1  C11        1  J3         2  Q4         1  Q4         2  Q4         5  Q4         6  Q4         7  U5         3
+NODENAME +VADC            $
+    C31        1  J1        19  R41        2  U9         8
+NODENAME +15P0V           $
+    J1        17
+NODENAME +12P0V           $
+    J1        15
+NODENAME +5V-VIN          $
+    C34        1  J1        25  U11        5  U11        6
+NODENAME +5V-USB0         $
+    J2        82
+NODENAME +5P0V            $
+    C17        1  J1        11  U5        19
+NODENAME +3P3V-AO         $
+    J1         6
+NODENAME +3P3V-20mA       $
+    J1        44
+NODENAME +3P3V            $
+    J1        13
+NODENAME 15P0V-ON         $
+    J1        18
+NODENAME 12P0V-ON         $
+    J1        16
+NODENAME 5P0V-ON          $
+    J1        12
+NODENAME 3PH-ENABLE2      $
+    J2        63
+NODENAME 3PH-ENABLE       $
+    J2        77
+NODENAME 3PH-DIRECTION2   $
+    J1         8
+NODENAME 3PH-DIRECTION    $
+    J2        75
+NODENAME 3P3V-ON          $
+    J1        14
+EOS

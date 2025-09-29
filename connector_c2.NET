@@ -1,0 +1,742 @@
+PARTS LIST
+
+2.2uF             HMK316ABJ225KL-TEC1
+10uF              C2012X5R1V106M085ACC2
+0.01uF            C1608X7R2A103M080AAC3
+0.1uF - DNP       CGA3E2X7R1H104M080AEC4
+0.047uF           C0603C473J1RACTUC5
+0.047uF           C0603C473J1RACTUC6
+1uF               C0603X7R500-105KNPC7
+22pF              C1608NP01H220J080AAC8
+0.1uF             CGA3E2X7R1H104M080AEC9
+10uF              C2012X5R1V106M085ACC10
+1uF               GRM21BC72A105KE01LC11
+1uF               GRM21BC72A105KE01LC12
+1uF               GRM21BC72A105KE01LC13
+1uF               GRM21BC72A105KE01LC14
+2.2uF             CGA3E3X5R1A225M080ABC15
+47pF              C1608NP02A470J080AAC16
+0.1uF             CGA3E2X7R1H104M080AEC17
+10uF              C2012X5R1V106M085ACC18
+1000pF            CEU3E2X7R2A102M080AEC19
+100pF             C1608NP01H101J080AAC20
+0.1uF             CGA3E2X7R1H104M080AEC21
+10uF              C2012X5R1V106M085ACC22
+0.047uF           C1608X7R1H473M080AEC23
+1000pF            CEU3E2X7R2A102M080AEC24
+100pF             C1608NP01H101J080AAC25
+0.1uF             CGA3E2X7R1H104M080AEC26
+22uF              C3216X5R1V226M160ACC27
+0.047uF           C1608X7R1H473M080AEC28
+0.047uF           C1608X7R1H473M080AEC29
+0.047uF           C1608X7R1H473M080AEC30
+1uF               C0603X7R500-105KNPC31
+0.1uF             CGA3E2X7R1H104M080AEC32
+100uF             MAL215099702E3  C33
+0.1uF             CGA3E2X7R1H104M080AEC34
+0.1uF             CGA3E2X7R1H104M080AEC35
+1uF               C0603X7R500-105KNPC36
+0.01uF            C1608X7R2A103M080AAC37
+1uF               C0603X7R500-105KNPC38
+1uF               C0603X7R500-105KNPC39
+1uF               C0603X7R500-105KNPC40
+1uF               C0603X7R500-105KNPC41
+1uF               C0603X7R500-105KNPC42
+1uF               C0603X7R500-105KNPC43
+1uF               C0603X7R500-105KNPC44
+1uF               C0603X7R500-105KNPC45
+0.1uF             CGA3E2X7R1H104M080AEC46
+1uF               C0603X7R500-105KNPC47
+1uF               C0603X7R500-105KNPC48
+1uF               C0603X7R500-105KNPC49
+1uF               C0603X7R500-105KNPC50
+47uF                              C51
+1uF               C0603X7R500-105KNPC52
+47uF                              C53
+0.1uF             CGA3E2X7R1H104M080AEC54
+0.1uF             CGA3E2X7R1H104M080AEC55
+0.1uF             CGA3E2X7R1H104M080AEC56
+47uF                              C57
+47uF                              C58
+47uF                              C59
+1uF               C0603X7R500-105KNPC60
+0.1uF             CGA3E2X7R1H104M080AEC61
+0.1uF             CGA3E2X7R1H104M080AEC62
+0.01uF            C1608X7R2A103M080AAC63
+0.1uF             CGA3E2X7R1H104M080AEC64
+22uF              CAPE830X690N    C65
+12V, 200mW        BZX584C12-V-G-08D1
+68V, 1.5W         1SMA5945BT3G    D2
+26V, 42.1         Model Name      D3
+3V, 300mW         BZX84C3V0-7-F   D4
+80V, 250mA        MMBD4448H-7-F   D6
+15V, 1A           LSM115JE3/TR13  D7
+40V, 1A           MBRM140T3G      D8
+40V, 1A           MBRM140T3G      D9
+40V, 1A           MBRM140T3G      D10
+40V, 1A           MBRM140T3G      D11
+30V, 200mA        BAT43WS RRG     D12
+15V, 1A           LSM115JE3/TR13  D13
+60V, 5A           SK56A-LTP       D14
+60V, 5A           SK56A-LTP       D15
+12V, 40V          PGB2010402KRHF  D16
+40V, 500mA        CMDSH05-4 TR PBFREED17
+12V, 200mW        BZX584C12-V-G-08D18
+40V, 3A           CDBA340L-HF     D19
+40V, 3A           CDBA340L-HF     D20
+60V, 5A           SK56A-LTP       D21
+60V, 5A           SK56A-LTP       D22
+100V, 2A          SSA210          D23
+100V, 2A          SSA210          D24
+36V, 1.5W         SZ1SMA5938BT3G  D25
+40V, 64.5V        SMAJ40A-13-F    D26
+500mA             MF-PSHT010KX-2  F1
+500mA             MF-PSHT010KX-2  F2
+500mA             MF-PSHT010KX-2  F3
+500mA             MF-PSHT010KX-2  F4
+2x56-POS          ESQT-128-02-G-D-530-LOW-BOTJ1
+2x56-POS          ESQT-128-02-G-D-530-HIGH-BOTJ2
+4-POS             502352-0410     J3
+2-POS             SSQ-102-04-G-S  J4
+2-POS             5600200220      J5
+4-POS             5600200420      J6
+5-POS (PLUG-5)    5600200520      J7
+5-POS (PLUG-4)    5600200520      J8
+5-POS (PLUG-3)    5600200520      J9
+5-POS (PLUG-2)    5600200520      J10
+3-POS             560020-0320     J11
+5-POS             5600200520      J12
+2-POS             TMM-102-02-S-S  J13
+2-POS             TMM-102-02-S-S  J14
+JUMPER-5          JUMPER-5        JP5
+JUMPER-5          JUMPER-5        JP6
+JUMPER-3          JUMPER-3        JP7
+JUMPER-5          JUMPER-5        JP9
+8.2µH, 4.5A       SRP6540-8R2M    L1
+8.2µH, 4.5A       SRP6540-8R2M    L2
+10uH, 350mA       CBC2016T100M    L3
+15uH, 2.11A       DR74-150-R      L4
+15uH, 2.11A       DR74-150-R      L5
+TP                S1751-46R       PTRIG
+100V, 135A        SQJQ410EL-T1_GE3Q1
+100V, 135A        SQJQ410EL-T1_GE3Q2
+20V, 6.8A         PMV16XNR        Q3
+60V, 300mA                        Q4
+-30V, -2A         STR2P3LLH6      Q5
+-30V, -2A         STR2P3LLH6      Q6
+-30V, -2A         STR2P3LLH6      Q7
+60V, 300mA                        Q8
+60V, 300mA                        Q9
+60V, 265mA        BSN20BKR        Q10
+60V, 265mA        BSN20BKR        Q11
+-30V, -2A         STR2P3LLH6      Q18
+60V, 300mA                        Q20
+-30V, -2A         STR2P3LLH6      Q23
+60V, 300mA                        Q24
+-30V, -2A         STR2P3LLH6      Q25
+60V, 300mA                        Q26
+-30V, -2A         STR2P3LLH6      Q27
+60V, 300mA                        Q28
+-30V, -2A         STR2P3LLH6      Q29
+60V, 300mA                        Q30
+1.10M             CPF0805B1M1E1   R1
+0.01              WSL2512R0100FEB R2
+100.00K           ERA-6APB104V    R3
+2.2K              ERJ-PA3F2201V   R4
+100K              CRCW0603100KDHEAPR5
+10                CRCW060310R0FKEAR6
+1K - DNP          CRCW06031K00FKTAR7
+1K                CRCW06031K00FKTAR8
+100.00K           ERA-3APB104V    R10
+820.00K           CPF0603B820KE1  R12
+100K              CRCW0603100KDHEAPR13
+100K              CRCW0603100KDHEAPR14
+100               RC0805FR-07100RLR15
+2.20M             RG2012P-225-B-T5R16
+470.00K           RG2012P-474-B-T5R17
+1M                CRCW06031M00FKEAR18
+1M                CRCW06031M00FKEAR19
+1M                CRCW06031M00FKEAR20
+75K               ERJ-3EKF7502V   R21
+1M                CRCW06031M00FKEAR22
+10                CRCW060310R0FKEAR23
+1M                CRCW06031M00FKEAR24
+51.1K             CRCW060351K1FKEAR26
+732K                              R27
+9.76K             CRCW06039K76FKEAR28
+30.9K             RMCF0603FT30K9  R29
+243K                              R30
+9.76K             CRCW06039K76FKEAR31
+1K                CRCW06031K00FKTAR33
+137K              CRCW0603137KFKEAR34
+9.76K             CRCW06039K76FKEAR35
+1K                CRCW06031K00FKTAR36
+100K              CRCW0603100KDHEAPR37
+18.2K             CRCW060318K2FKTAR38
+174K              RC0603FR-07174KLR39
+9.76K             CRCW06039K76FKEAR41
+100K              CRCW0603100KDHEAPR42
+100K              CRCW0603100KDHEAPR44
+100K              CRCW0603100KDHEAPR46
+1M                CRCW06031M00FKEAR52
+1M                CRCW06031M00FKEAR54
+1M                CRCW06031M00FKEAR55
+4.12K             CRCW06034K12FKEAR56
+1K                CRCW06031K00FKTAR57
+100K              CRCW0603100KDHEAPR58
+100K              CRCW0603100KDHEAPR59
+0.008             ERJ-MS4HF8M0U   R62
+86.60K            ERA-6AEB8662V   R63
+2.70M             RGT2012P-275-B-T5R64
+100K              CRCW0603100KDHEAPR68
+100K              CRCW0603100KDHEAPR69
+1M                CRCW06031M00FKEAR70
+1M                CRCW06031M00FKEAR71
+0-Ohm                             R72
+0-Ohm                             R73
+120               RK73H2ARTTD1200FR74
+47                RC0805FR-0747RL R75
+47                RC0805FR-0747RL R76
+120               RK73H2ARTTD1200FR77
+100K              CRCW0603100KDHEAPR82
+100K              CRCW0603100KDHEAPR84
+100K              CRCW0603100KDHEAPR85
+100K              CRCW0603100KDHEAPR86
+100K              CRCW0603100KDHEAPR88
+100K              CRCW0603100KDHEAPR89
+100K              CRCW0603100KDHEAPR90
+1M                CRCW06031M00FKEAR91
+1M                CRCW06031M00FKEAR92
+453               ERJ-P14F4530U   R93
+1M                CRCW06031M00FKEAR94
+100K              CRCW0603100KDHEAPR95
+2K                35212K0FT       R96
+5.1K              CRCW06035K10FKEBCR97
+5.1K              CRCW06035K10FKEBCR98
+0.02              ERJ-8CWFR020V   R99
+1M                CRCW06031M00FKEAR100
+1.5M              RC0603FR-071M5L R101
+294                               R102
+CM Filter/ESD/USB ECMF02-4CMX8    T1
+TP                S1751-46R       TP1
+TP                S1751-46R       TP2
+TP                S1751-46R       TP3
+TP                S1751-46R       TP4
+TP                S1751-46R       TP5
+TP                S1751-46R       TP6
+TP                S1751-46R       TP7
+LINEAR VREG       LT3008IDC#TRMPBFU1
+NAND              SN74LVC1G38DSFR U2
+SURGE PROT IDEAL DLTC4364HDE-2#TRPBFU3
+CURRENT MON - DNP ZXCT1086E5TA    U4
+COMP              LMC7215IM5/NOPB U5
+SW VREG BUCK      LT3504IUFD#PBF  U6
+D-FLOP            NC7SP74L8X      U7
+D-FLOP            NC7SP74L8X      U8
+INV SCHMITT       NC7SP14L6X      U9
+INV SCHMITT       NC7SP14L6X      U10
+SWITCH ANALOG 2x SPDTTS3A5223RSWR    U12
+MCU RESET         STM6315RGW13F   U13
+OPAMP             OP727ARUZ-REEL  U14
+RS232 XVER        MAX3226EETE+T   U16
+RS232 XVER        MAX3226EETE+T   U17
+RS232 XVER        MAX3226EETE+T   U18
+HIGH SIDE SW      AP2280-1FMG-7   U19
+HIGH SIDE SW      AP2280-1FMG-7   U20
+HIGH SIDE SW      AP2280-1FMG-7   U21
+BUFF              74AUP1G07GW,125 U22
+BUFF              74AUP1G07GW,125 U23
+BUFF              74AUP1G07GW,125 U24
+BUFF              74AUP1G07GW,125 U25
+SW SPDT           TPS22860DBVR    U26
+RS485-FULL DUPLEX LTC2863MPS8-2#PBFU27
+SW SPDT           TPS22860DBVR    U28
+FRAM              MB85RC256VPNF-G-JNERE1U29
+CURRENT MON       ZXCT1086E5TA    U30
+INV SCHMITT       NC7SP14L6X      U31
+=Value                            U1000
+=Value                            U1001
+EOS
+NET LIST
+
+NODENAME VTRIG-ON         $
+    J1        50  R95        2  U26        6
+NODENAME VFRAM-ON         $
+    J2        65  R5         2  U28        6
+NODENAME VBATT-ON         $
+    J1         9  R13        2  U2         2
+NODENAME VBATT            $
+    C61        1  R1         1  R3         2  U14        5
+NODENAME VADC-ON          $
+    J2        84
+NODENAME U27-SPWR         $
+    C41        1  C56        1  C63        1  U21        1  U21        3  U27        1
+NODENAME U18-SPWR         $
+    C55        1  U18       12  U18       13  U20        1  U20        3
+NODENAME U17-SPWR         $
+    C54        1  U17       12  U17       13  U19        1  U19        3
+NODENAME U1-3P3V-OUT      $
+    C2         1  Q4         1  Q5         2  R16        2  R20        2  R22        1  U1         2  U1         3
+NODENAME TxD-EIA-OUT      $
+    J8         3  U16       10
+NODENAME TRIGGER-OUT      $
+    J1        23  R58        2  U8         3
+NODENAME TP7              $
+    J2        82  TP7        1
+NODENAME TP6              $
+    J2        67  TP6        1
+NODENAME TP5              $
+    J1        52  TP5        1
+NODENAME TP4              $
+    J1        41  TP4        1
+NODENAME TP3              $
+    J2        96  TP3        1
+NODENAME TP2              $
+    J2        57  TP2        1
+NODENAME TP1              $
+    J2        56  TP1        1
+NODENAME T\3\6\-\S\T\P\1\-\S\T\B\Y\$
+    J2       108
+NODENAME T\3\6\-\S\T\P\1\-\F\L\A\G\$
+    J2       104
+NODENAME T\3\6\-\S\T\P\1\-\B\U\S\Y\$
+    J2       106
+NODENAME T\3\6\-\S\P\I\2\-\C\S\$
+    J2       109
+NODENAME T\3\6\-\S\P\I\0\-\C\S\$
+    J2       101
+NODENAME T\3\6\-\I\O\X\-\I\N\T\R\$
+    J1         7
+NODENAME T36-VIOX-ON      $
+    J1        54
+NODENAME T36-VBATT-MON    $
+    J1         3  R70        2  U14        6  U14        7
+NODENAME T36-USB-PWR      $
+    J1        53  R100       1  R101       2
+NODENAME T36-UART-TX6     $
+    J2        59  U27        3
+NODENAME T36-UART-TX5     $
+    J1        29
+NODENAME T36-UART-TX4     $
+    J1        49  U18        8
+NODENAME T36-UART-TX3     $
+    J1        45  U17        8
+NODENAME T36-UART-TX1     $
+    J1        35  U16        8
+NODENAME T36-UART-RX6     $
+    J2        61  U27        2
+NODENAME T36-UART-RX5     $
+    J1         2
+NODENAME T36-UART-RX4     $
+    J1        47  U18        6
+NODENAME T36-UART-RX3     $
+    J1        43  U17        6
+NODENAME T36-UART-RX1     $
+    J1        33  U16        6
+NODENAME T36-TRIGGER-CLR  $
+    J1        24  R59        2  U9         2
+NODENAME T36-SWREG-PGOOD  $
+    J1        32  R68        2  U6        23
+NODENAME T36-SUPR-INDEX   $
+    J1        39
+NODENAME T36-SUPR-B-CHAN  $
+    J1        30
+NODENAME T36-SUPR-A-CHAN  $
+    J1        28
+NODENAME T36-STP1-ISENSE  $
+    J1        20
+NODENAME T36-SPI2-SCK     $
+    J2       103
+NODENAME T36-SPI2-MOSI    $
+    J2       107
+NODENAME T36-SPI2-MISO    $
+    J2       105
+NODENAME T36-SPI0-SCK     $
+    J2        95
+NODENAME T36-SPI0-MOSI    $
+    J2        99
+NODENAME T36-SPI0-MISO    $
+    J2        97
+NODENAME T36-RS485-ON     $
+    J1        37  R88        2  U21        4
+NODENAME T36-P52          $
+    J1        26
+NODENAME T36-P30-PWM      $
+    J1         4
+NODENAME T36-P29-PWM      $
+    J1         8
+NODENAME T36-P15-A1       $
+    J1        51
+NODENAME T36-OWD          $
+    J2        80
+NODENAME T36-ON           $
+    J1        10  Q30        1  R92        1
+NODENAME T36-IBATT-MON    $
+    J1         5  R71        2  U14        1  U14        2
+NODENAME T36-I2C3-SDA     $
+    J2        79
+NODENAME T36-I2C3-SCL     $
+    J2        81
+NODENAME T36-I2C2-SDA     $
+    J2        83
+NODENAME T36-I2C2-SCL     $
+    J2        85
+NODENAME T36-I2C1-SDA     $
+    J2        87
+NODENAME T36-I2C1-SCL     $
+    J2        89
+NODENAME T36-I2C0-SDA     $
+    J2        91  Q11        3
+NODENAME T36-I2C0-SCL     $
+    J2        93  Q10        3
+NODENAME T36-FLOW-IN      $
+    C64        1  J1        22  R102       1
+NODENAME T36-DCM-ISENSE-EXT2$
+    J2        86
+NODENAME T36-DCM-ISENSE-EXT1$
+    J2        88
+NODENAME T36-DCM-ISENSE   $
+    J2        90
+NODENAME T36-DCM-IN2      $
+    J2        92
+NODENAME T36-DCM-IN1      $
+    J2        94
+NODENAME T36-A21-DAC0     $
+    J2       100
+NODENAME T36-3V3          $
+    C59        1  D12        A  J1        27  JP7        3  U16       12  U16       13  U28        4  U28        5
+NODENAME T36-3PH-SPD-FDBK $
+    J2        62
+NODENAME T36-3PH-SPD-CTRL $
+    J2       102
+NODENAME T36-3PH-IPUMP-FDBK$
+    J2        98
+NODENAME SW5              $
+    L3         1  U6        24
+NODENAME STP1-ENABLE      $
+    J2        73
+NODENAME SPWR10           $
+    JP6        5  Q25        2  R84        2
+NODENAME SPWR9            $
+    JP5        5  Q23        2  R82        2
+NODENAME SPWR8            $
+    JP9        5  Q27        2  R86        2
+NODENAME SLAVE-I2C0-SDA   $
+    Q11        2  R97        1  U29        5
+NODENAME SLAVE-I2C0-SCL   $
+    Q10        2  R98        1  U29        6
+NODENAME SENSE            $
+    Q2         5  R62        1  U3         2
+NODENAME S\H\D\N\         $
+    Q3         3  U3         7  U3         8
+NODENAME RxD-EIA-IN       $
+    D19        A  J8         2  U16        5
+NODENAME RS485-TxD-OUT-Z- $
+    J12        4  R75        1
+NODENAME RS485-TxD-OUT-Y+ $
+    J12        5  R76        1
+NODENAME RS485-TxD-OUT-   $
+    J13        2  R75        2  U27        6
+NODENAME RS485-TxD-OUT+   $
+    R76        2  R77        1  U27        5
+NODENAME RS485-RxD-IN-B-  $
+    J12        3  R73        1
+NODENAME RS485-RxD-IN-A+  $
+    J12        2  R72        1
+NODENAME RS485-RxD-IN-    $
+    D20        A  R73        2  R74        1  U27        7
+NODENAME RS485-RxD-IN+    $
+    J14        2  R72        2  U27        8
+NODENAME R\E\S\E\T\       $
+    R69        1  U2         1  U13        2
+NODENAME PRE-TRIG         $
+    PTRIG      1  U7         3  U8         6
+NODENAME P\R\E\           $
+    U7         1  U8         7  U10        4
+NODENAME O\C\P\-\C\O\M\P\ $
+    U5         1  U13        3
+NODENAME NetT1-4          $
+    T1         4  T1        4a
+NODENAME NetR38-2         $
+    R38        2  U6        17
+NODENAME NetR10-1         $
+    R10        1  R12        2  U5         3
+NODENAME NetR7-2          $
+    R7         2  U4         1
+NODENAME NetQ29-1         $
+    Q29        1  Q30        3  R91        1
+NODENAME NetQ27-1         $
+    Q27        1  Q28        3  R86        1
+NODENAME NetQ25-1         $
+    Q25        1  Q26        3  R84        1
+NODENAME NetQ23-1         $
+    Q23        1  Q24        3  R82        1
+NODENAME NetQ18-1         $
+    Q18        1  Q20        3  R52        1
+NODENAME NetQ7-1          $
+    Q7         1  Q9         3  R85        1
+NODENAME NetQ6-1          $
+    Q6         1  Q8         3  R19        1
+NODENAME NetQ4-3          $
+    Q4         3  R20        1  R21        1
+NODENAME NetQ3-1          $
+    Q3         1  R14        1  U2         4
+NODENAME NetQ1-1          $
+    Q1         1  R6         2
+NODENAME NetJP7-2         $
+    JP7        2  U16        9
+NODENAME NetJ14-1         $
+    J14        1  R74        2
+NODENAME NetJ13-1         $
+    J13        1  R77        2
+NODENAME NetJ11-2         $
+    J11        2  R102       2
+NODENAME NetF4-2          $
+    F4         2  Q25        3
+NODENAME NetF3-2          $
+    F3         2  Q23        3
+NODENAME NetF2-1          $
+    F2         1  J8         5
+NODENAME NetF1-2          $
+    F1         2  J11        1
+NODENAME NetD23_K         $
+    D23        K  R96        1
+NODENAME NetD19_K         $
+    D19        K  D20        K  R93        1
+NODENAME NetD16-1         $
+    D16        1  J5         2  R57        1
+NODENAME NetD13_A         $
+    D13        A  Q18        3
+NODENAME NetD11_K         $
+    D11        K  L5         1  R36        1  U6         7
+NODENAME NetD11_A         $
+    D11        A  U6         8
+NODENAME NetD10_K         $
+    D10        K  L4         1  R33        1  U6         4
+NODENAME NetD10_A         $
+    D10        A  U6         3
+NODENAME NetD9_K          $
+    D9         K  L2         1  U6         2
+NODENAME NetD9_A          $
+    D9         A  U6         1
+NODENAME NetD8_K          $
+    D8         K  L1         1  U6         5
+NODENAME NetD8_A          $
+    D8         A  U6         6
+NODENAME NetD7_A          $
+    D7         A  Q6         3
+NODENAME NetD4-3          $
+    D4         3  R93        2  R94        1  U12        4  U31        2
+NODENAME NetD2_K          $
+    D2         K  R4         1  U3         6
+NODENAME NetD2_A          $
+    D2         A  D3         A
+NODENAME NetC62-1         $
+    C62        1  R8         2  U14        3
+NODENAME NetC52-1         $
+    C52        1  U18       15
+NODENAME NetC50-2         $
+    C50        2  U18       16
+NODENAME NetC50-1         $
+    C50        1  U18        1
+NODENAME NetC49-2         $
+    C49        2  U18        2
+NODENAME NetC49-1         $
+    C49        1  U18        3
+NODENAME NetC48-1         $
+    C48        1  U18        4
+NODENAME NetC47-1         $
+    C47        1  U17       15
+NODENAME NetC45-2         $
+    C45        2  U17       16
+NODENAME NetC45-1         $
+    C45        1  U17        1
+NODENAME NetC44-2         $
+    C44        2  U17        2
+NODENAME NetC44-1         $
+    C44        1  U17        3
+NODENAME NetC43-1         $
+    C43        1  U17        4
+NODENAME NetC42-1         $
+    C42        1  U16       15
+NODENAME NetC40-2         $
+    C40        2  U16       16
+NODENAME NetC40-1         $
+    C40        1  U16        1
+NODENAME NetC39-2         $
+    C39        2  U16        2
+NODENAME NetC39-1         $
+    C39        1  U16        3
+NODENAME NetC38-1         $
+    C38        1  U16        4
+NODENAME NetC34-2         $
+    C34        2  R23        1
+NODENAME NetC34-1         $
+    C34        1  Q5         1  R21        2
+NODENAME NetC32-1         $
+    C32        1  D17        A  R56        1  R57        2  U10        2
+NODENAME NetC25-2         $
+    C25        2  R39        1  R41        1  U6        19
+NODENAME NetC24-1         $
+    C24        1  R36        2
+NODENAME NetC20-2         $
+    C20        2  R34        1  R35        1  U6        21
+NODENAME NetC19-1         $
+    C19        1  R33        2
+NODENAME NetC16-2         $
+    C16        2  R29        1  R31        1  U6        22
+NODENAME NetC15-2         $
+    C15        2  U6        25
+NODENAME NetC8-2          $
+    C8         2  R26        1  R28        1  U6        20
+NODENAME NetC5-2          $
+    C5         2  U3        13
+NODENAME NetC4-1          $
+    C4         1  R7         1  U5         4
+NODENAME NetC1-1          $
+    C1         1  R15        2  U1         4  U1         5
+NODENAME J10-TxD-OUT      $
+    J10        4  U18       10
+NODENAME J10-SPWR-ON      $
+    J1        42  Q26        1  R90        2  U20        4
+NODENAME J10-SPWR         $
+    F4         1  J10        5
+NODENAME J10-RxD-IN       $
+    J10        3  U18        5
+NODENAME J9-TxD-OUT       $
+    J9         4  U17       10
+NODENAME J9-SPWR-ON       $
+    J1        40  Q24        1  R89        2  U19        4
+NODENAME J9-SPWR          $
+    F3         1  J9         5
+NODENAME J9-RxD-IN        $
+    J9         2  U17        5
+NODENAME J8-SPWR-ON       $
+    J1        38  Q28        1
+NODENAME J8-SPWR          $
+    F2         2  Q27        3
+NODENAME IOX0             $
+    J2        63
+NODENAME IBATT            $
+    R8         1  U30        1
+NODENAME HGATE            $
+    C6         2  D1         K  R6         1  U3         5
+NODENAME GND              $
+    C1         2  C2         2  C3         2  C4         2  C5         1  C6         1  C7         2  C9         2  C10        2  C11        2  C12        2  C13        2  C14        2  C17        2  C18        2  C21        2  C22        2  C23        2  C26        2  C27        2  C28        2  C29        2  C30        2  C31        2  C32        2  C33        2  C35        2  C36        2  C37        2  C38        2  C41        2  C42        2  C43        2  C46        2  C47        2  C48        2  C51        2  C52        2  C53        2  C54        2  C55        2  C56        2  C57        2  C58        2  C59        2  C60        2  C61        2  C62        2  C63        2  C64        2  C65        2  D3         K  D4         1  D16        2  D24        A  D25        A  D26        A  J1         1  J2       110  J3         3  J3         4  J4         1  J5         1  J6         3  J6         4  J7         1  J8         1  J9         1  J10        1  J11        3  J12        1  JP7        1  Q3         2  Q4         2  Q8         2  Q9         2  Q20        2  Q24        2  Q26        2  Q28        2  Q30        2  R3         1  R5         1  R12        1  R13        1  R17        1  R18        1  R22        2  R24        2  R28        2  R30        1  R31        2  R35        2  R37        2  R38        1  R41        2  R42        2  R44        2  R46        2  R54        1  R55        1  R58        1  R59        1  R63        1  R70        1  R71        1  R88        1  R89        1  R90        1  R92        2  R94        2  R95        1  R101       1  T1         5  T1         8  U1         6  U1         7  U2         3  U3         9  U3        10  U3        11  U3        12  U3        15  U4         2  U5         5  U6        10  U6        18  U6        27  U6        29  U7         4  U7         6  U7         7  U8         4  U9         3  U10        3  U12        2  U12        6  U12        8  U13        1  U14        4  U16       11  U16       17  U17        9  U17       11  U17       17  U18        9  U18       11  U18       17  U19        2  U19        7  U20        2  U20        7  U21        2  U21        7  U22        3  U23        3  U24        3  U25        3  U26        2  U27        4  U28        2  U29        4  U30        2  U31        3
+NODENAME FSV-ENABLE       $
+    J2        71
+NODENAME FB               $
+    R63        2  R64        1  U3        14
+NODENAME EXTBATT2         $
+    D15        A  J6         2
+NODENAME EXTBATT1         $
+    D14        A  J6         1
+NODENAME EN/UVLO          $
+    R27        1  R30        2  U6        16
+NODENAME DGATE            $
+    D18        K  Q2         1  U3         3
+NODENAME DCM-ENABLE       $
+    J2        69
+NODENAME D-USB0_N         $
+    J2        58  T1         7
+NODENAME D-USB0           $
+    J2        60  T1         6
+NODENAME D-IN_N           $
+    J7         3  T1         2
+NODENAME D-IN             $
+    J7         4  T1         3
+NODENAME C\L\R\           $
+    U7         2  U8         2  U9         4
+NODENAME BATT-PWR         $
+    C65        1  D14        K  D15        K  D21        K  D22        K  D26        K  R99        1  U30        3
+NODENAME BATT2            $
+    D22        A  J3         2
+NODENAME BATT1            $
+    D21        A  J3         1
+NODENAME B\U\S\-\A\C\T\I\V\E\$
+    J1        31  U12        3  U31        4
+NODENAME AIN7             $
+    J2        64
+NODENAME AIN6             $
+    J2        66
+NODENAME AIN5             $
+    J2        68
+NODENAME AIN4             $
+    J2        70
+NODENAME AIN3             $
+    J2        72
+NODENAME AIN2             $
+    J2        74
+NODENAME AIN1             $
+    J2        76
+NODENAME AIN0             $
+    J2        78
+NODENAME ADJ              $
+    R16        1  R17        2  U1         1
+NODENAME A328-PD7         $
+    J1        34
+NODENAME A328-PC5         $
+    J1        48
+NODENAME A328-PC4         $
+    J1        46
+NODENAME A328-PB7         $
+    J1        55
+NODENAME A328-PB1         $
+    J1        36
+NODENAME +VTRIG           $
+    C36        1  D17        K  R56        2  U7         8  U8         1  U8         8  U9         6  U10        6  U26        1
+NODENAME +VIOX            $
+    J1        21
+NODENAME +VFRAM           $
+    C60        1  Q10        1  Q11        1  R97        2  R98        2  U28        1  U29        1  U29        8
+NODENAME +VBATT-PRE-SENSE $
+    C33        1  R2         1  R62        2  R64        2  U3         1  U4         3
+NODENAME +VBATT-IN-FETS   $
+    D1         A  D18        A  Q1         2  Q1         3  Q1         4  Q2         2  Q2         3  Q2         4  U3         4
+NODENAME +VBATT-IN        $
+    Q1         5  R4         2  R15        1  R99        2  U30        4
+NODENAME +VBATT-ACTIVE-PROT$
+    C11        1  C12        1  C13        1  C14        1  C15        1  D23        A  D24        K  D25        K  J4         2  L3         2  R1         2  R2         2  R27        2  R96        2  U4         4  U6         9  U6        11  U6        26  U6        28
+NODENAME +VADC            $
+    J1        19
+NODENAME +15P0V           $
+    C24        2  C25        1  C26        1  C27        1  J1        17  JP5        4  JP6        4  JP9        4  L5         2  R39        2
+NODENAME +12P0V           $
+    C19        2  C20        1  C21        1  C22        1  J1        15  JP5        3  JP6        3  JP9        3  L4         2  R34        2
+NODENAME +5VOUT           $
+    F1         1  Q7         3
+NODENAME +5V-VIN          $
+    C7         1  D6         3  D7         K  J1        25  R18        2
+NODENAME +5V-USB0         $
+    D6         1  J7         2  R100       2  T1         1
+NODENAME +5V-T36-ON       $
+    Q6         2  Q8         1  Q29        3  R19        2  R24        1
+NODENAME +5P0V            $
+    C8         1  C9         1  C10        1  C35        1  J1        11  JP5        2  JP6        2  JP9        2  L1         2  Q7         2  Q29        2  R26        2  R85        2  R91        2  U14        8
+NODENAME +3P3V-AO         $
+    C3         1  C31        1  C37        1  C46        1  C58        1  D12        K  D13        K  J1         6  R10        2  R14        2  R55        2  R68        1  R69        2  U2         6  U4         5  U5         2  U12        1  U12        5  U13        4  U22        5  U23        5  U24        5  U25        5  U26        4  U26        5  U30        5  U31        6
+NODENAME +3P3V-20mA       $
+    J1        44  Q5         3  Q18        2  Q20        1  R23        2  R52        2  R54        2
+NODENAME +3P3V            $
+    C16        1  C17        1  C18        1  C51        1  C53        1  C57        1  J1        13  JP5        1  JP6        1  JP9        1  L2         2  R29        2  U19        5  U19        6  U20        5  U20        6  U21        5  U21        6
+NODENAME 15P0V-SS4        $
+    C30        1  U6        12  U25        4
+NODENAME 15P0V-ON         $
+    J1        18  R46        1  U25        2
+NODENAME 12P0V-SS3        $
+    C29        1  U6        15  U24        4
+NODENAME 12P0V-ON         $
+    J1        16  R44        1  U24        2
+NODENAME 5P0V-SS1         $
+    C23        1  U6        13  U22        4
+NODENAME 5P0V-ON          $
+    J1        12  R37        1  U22        2
+NODENAME 3PH-ENABLE       $
+    J2        77  Q9         1
+NODENAME 3PH-DIRECTION    $
+    J2        75
+NODENAME 3P3V-SS2         $
+    C28        1  U6        14  U23        4
+NODENAME 3P3V-ON          $
+    J1        14  R42        1  U23        2
+EOS

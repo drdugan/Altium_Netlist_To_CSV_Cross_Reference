@@ -1,0 +1,20 @@
+Option A: specific connectors
+python altium_netlist_to_csv.py project_netlist.txt -o pins.csv --connectors J1 J2
+
+Option B: all connectors that start with “J”
+python altium_netlist_to_csv.py project_netlist.txt -o pins.csv --include '^J\d+$'
+
+Optional: enforce pin ranges per connector (if you want blanks for missing pins)
+python altium_netlist_to_csv.py project_netlist.txt -o pins.csv --connectors J1 J2 --ranges J1:1-55 J2:56-110
+
+
+python altium_netlist_to_csv.py processor_c3.net -o ./net_to_csv_output/processor_c3.csv --connectors J1 J2 P4 P5 P6 P7 U24 U27
+python altium_netlist_to_csv.py processor_b2.net -o ./net_to_csv_output/processor_b2.csv --connectors J1 J2 P4 P5 P6 P7 U8
+python altium_netlist_to_csv.py droc_c3.net -o ./net_to_csv_output/droc_c3.csv --connectors J1 J2 U3
+python altium_netlist_to_csv.py connector_c2.net -o ./net_to_csv_output/connector_c2.csv --connectors J1 J2
+python altium_netlist_to_csv.py connector_d3.net -o ./net_to_csv_output/connector_d3.csv --connectors J1 J2
+python altium_netlist_to_csv.py connector_e2.net -o ./net_to_csv_output/connector_e2.csv --connectors J1 J2
+python altium_netlist_to_csv.py driver_c1.net -o ./net_to_csv_output/driver_c1.csv --connectors J1 J2
+python altium_netlist_to_csv.py driver_d2.net -o ./net_to_csv_output/driver_d2.csv --connectors J1 J2
+python altium_netlist_to_csv.py driver_e1.net -o ./net_to_csv_output/driver_e1.csv --connectors J1 J2
+python altium_netlist_to_csv.py driver2_a0.net -o ./net_to_csv_output/driver2_a0.csv --connectors J1 J2

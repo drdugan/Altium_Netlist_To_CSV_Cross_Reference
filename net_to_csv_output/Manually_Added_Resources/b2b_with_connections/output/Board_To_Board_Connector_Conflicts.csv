@@ -1,0 +1,111 @@
+Connector,Pin,Label conflict,Device conflict,Net ID Pin conflict,Files With Conflicts,Label unique,Device unique,Device present,Net ID Pin present,Net ID Pin unique
+J1,1,False,False,False,,GND,,0,0,
+J1,2,False,False,False,,T36-UART-RX5,T36,2,2,D34
+J1,3,False,False,False,,T36-VBATT-MON,,0,0,
+J1,4,True,True,True,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,FSV-ENABLE2; T36-P30-PWM,IOX1; T36,2,2,12; D30
+J1,5,False,False,False,,T36-IBATT-MON,,0,0,
+J1,6,False,False,False,,3P3V-AO,,0,0,
+J1,7,False,False,False,,T36-IOX-INTR_,T36,2,2,D24
+J1,8,True,True,True,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,3PH-DIRECTION2; T36-P29-PWM,IOX1; T36,2,2,13; D29
+J1,9,False,False,False,,VBATT-ON,,0,0,
+J1,10,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-11; T36-ON,,0,0,
+J1,11,False,False,False,,5P0V,,0,0,
+J1,12,False,False,False,,5P0V-ON,,0,0,
+J1,13,False,False,False,,3P3V,,0,0,
+J1,14,False,False,True,processor_b2; processor_c3,3P3V-ON,IOX0,2,2,15; 7
+J1,15,False,False,False,,12P0V,,0,0,
+J1,16,False,False,True,processor_b2; processor_c3,12P0V-ON,IOX0,2,2,14; 6
+J1,17,False,False,False,,15P0V,,0,0,
+J1,18,False,False,True,processor_b2; processor_c3,15P0V-ON,IOX0,2,2,13; 5
+J1,19,False,False,False,,VADC,,0,0,
+J1,20,False,False,False,,T36-STP1-ISENSE,T36,2,2,A9
+J1,21,False,False,False,,VIOX,,0,0,
+J1,22,False,False,False,,T36-FLOW-IN,T36,1,1,D22
+J1,23,False,False,False,,TRIGGER-OUT,,0,0,
+J1,24,False,False,False,,T36-TRIGGER-CLR,T36,2,2,D53
+J1,25,False,False,False,,5V-VIN,,0,0,
+J1,26,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-FLOW-IN2; T36-P52,T36,2,2,D52
+J1,27,False,False,False,,T36-3V3,,0,0,
+J1,28,False,False,False,,T36-SUPR-A-CHAN,T36,2,2,D21
+J1,29,False,False,False,,T36-UART-TX5,T36,2,2,D33
+J1,30,False,False,False,,T36-SUPR-B-CHAN,T36,2,2,D20
+J1,31,False,False,False,,BUS-ACTIVE_,,0,0,
+J1,32,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,SC-VOUT; T36-SWREG-PGOOD,,0,0,
+J1,33,False,False,False,,T36-UART-RX1,T36,2,2,D0
+J1,34,False,False,False,,A328-PD7,,0,0,
+J1,35,False,False,False,,T36-UART-TX1,T36,2,2,D1
+J1,36,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,A328-PB1; J1-SPARE36,,0,0,
+J1,37,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-RS485-ON; T36-XMIT-RCV_,T36,2,2,D26
+J1,38,False,False,True,processor_b2; processor_c3,J8-SPWR-ON,IOX0,2,2,12; 4
+J1,39,False,False,False,,T36-SUPR-INDEX,T36,2,2,D17
+J1,40,False,False,True,processor_b2; processor_c3,J9-SPWR-ON,IOX0,2,2,11; 3
+J1,41,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-7; TP4,IOX1,1,1,6
+J1,42,False,False,True,processor_b2; processor_c3,J10-SPWR-ON,IOX0,2,2,10; 2
+J1,43,False,False,False,,T36-UART-RX3,T36,2,2,D7
+J1,44,False,False,False,,3P3V-20mA,,0,0,
+J1,45,False,False,False,,T36-UART-TX3,T36,2,2,D8
+J1,46,False,False,False,,A328-PC4,,0,0,
+J1,47,False,False,False,,T36-UART-RX4,T36,2,2,D31
+J1,48,False,False,False,,A328-PC5,,0,0,
+J1,49,False,False,False,,T36-UART-TX4,T36,2,2,D32
+J1,50,False,False,False,,VTRIG-ON,,0,0,
+J1,51,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-P15-A1; T36-STP2-CS_,T36,2,2,D15
+J1,52,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-8; TP5,IOX1,1,1,7
+J1,53,True,False,True,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-P14-A0; T36-SUPR-INDEX2; T36-USB-PWR,T36,2,2,D14; D16
+J1,54,False,False,False,,T36-VIOX-ON,T36,2,2,D2
+J1,55,False,False,False,,A328-PB7,,0,0,
+J2,56,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,5V-USB; IOX1-4; TP1,,0,0,
+J2,57,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-5; TP2,IOX1,1,1,4
+J2,58,False,False,False,,D-USB0_N,,0,0,
+J2,59,False,False,False,,T36-UART-TX6,T36,2,2,D48
+J2,60,False,False,False,,D-USB0,,0,0,
+J2,61,False,False,False,,T36-UART-RX6,T36,2,2,D47
+J2,62,False,False,False,,T36-3PH-SPD-FDBK,T36,2,2,D25
+J2,63,True,False,True,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,3PH-ENABLE2; IOX0,IOX0,2,2,0; 15
+J2,64,False,False,False,,AIN7,IOX1,1,1,9
+J2,65,True,False,True,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1; VFRAM-ON,IOX0,2,2,1; 14
+J2,66,False,False,False,,AIN6,IOX1,1,1,10
+J2,67,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-9; J2-SPARE67; TP6,,0,0,
+J2,68,False,False,False,,AIN5,IOX1,1,1,11
+J2,69,True,False,True,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,DCM-ENABLE; STP2-ENABLE,IOX0,2,2,13; 3
+J2,70,False,False,False,,AIN4,,0,0,
+J2,71,False,False,True,processor_b2; processor_c3,FSV-ENABLE,IOX0,2,2,12; 4
+J2,72,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,AIN3; T36-STP2-ISENSE,,0,0,
+J2,73,False,False,True,processor_b2; processor_c3,STP1-ENABLE,IOX0,2,2,11; 5
+J2,74,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,AIN2; T36-SUPR-INDEX2,,0,0,
+J2,75,False,False,True,processor_b2; processor_c3,3PH-DIRECTION,IOX0,2,2,10; 7
+J2,76,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,AIN1; DPSI-; T36-DROC-B-PWM-,T36,1,1,D30
+J2,77,False,False,True,processor_b2; processor_c3,3PH-ENABLE,IOX0,2,2,0; 8
+J2,78,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,AIN0; DPSI+; T36-DROC-B-PWM+,T36,1,1,D29
+J2,79,False,False,False,,T36-I2C3-SDA,,0,0,
+J2,80,False,False,False,,T36-OWD,,0,0,
+J2,81,False,False,False,,T36-I2C3-SCL,,0,0,
+J2,82,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,5V-USB0; J2-SPARE82; TP7,,0,0,
+J2,83,False,False,False,,T36-I2C2-SDA,T36,2,2,D4
+J2,84,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-10; J2-SPARE84; VADC-ON,IOX0,1,1,9
+J2,85,False,False,False,,T36-I2C2-SCL,T36,2,2,D3
+J2,86,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-3PH-IPUMP-FDBK2; T36-DCM-ISENSE-EXT2,T36,2,2,D50
+J2,87,False,False,False,,T36-I2C1-SDA,T36,2,2,D38
+J2,88,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-3PH-SPD-FDBK2; T36-DCM-ISENSE-EXT1,T36,2,2,D49
+J2,89,False,False,False,,T36-I2C1-SCL,T36,2,2,D37
+J2,90,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-DCM-ISENSE; T36-STP2-FLAG,T36,2,2,D35
+J2,91,False,False,False,,T36-I2C0-SDA,T36,2,2,D18
+J2,92,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-DCM-IN2; T36-DROC-A-PWM-; T36-STP2-BUSY,T36,2,2,D6
+J2,93,False,False,False,,T36-I2C0-SCL,T36,2,2,D19
+J2,94,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-DCM-IN1; T36-DROC-A-PWM+; T36-STP2-STBY,T36,2,2,D5
+J2,95,False,False,False,,T36-SPI0-SCK,T36,1,1,D27
+J2,96,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,IOX1-6; TP3,,0,0,
+J2,97,False,False,False,,T36-SPI0-MISO,T36,2,2,D12
+J2,98,False,False,False,,T36-3PH-IPUMP-FDBK,T36,2,2,A20
+J2,99,False,False,False,,T36-SPI0-MOSI,T36,2,2,D11
+J2,100,True,False,False,connector_c2; connector_d3; connector_e2; driver2_a0; driver_c1; driver_d2; driver_e1; droc_c3; processor_b2; processor_c3,T36-3PH-SPD-CTRL2; T36-A21-DAC0,T36,2,2,A21
+J2,101,False,False,False,,T36-SPI0-CS_,T36,2,2,D40
+J2,102,False,False,False,,T36-3PH-SPD-CTRL,T36,2,2,A22
+J2,103,False,False,False,,T36-SPI2-SCK,T36,2,2,D46
+J2,104,False,False,False,,T36-STP1-FLAG_,T36,2,2,D41
+J2,105,False,False,False,,T36-SPI2-MISO,T36,2,2,D45
+J2,106,False,False,False,,T36-STP1-BUSY_,T36,2,2,D43
+J2,107,False,False,False,,T36-SPI2-MOSI,T36,2,2,D44
+J2,108,False,False,False,,T36-STP1-STBY_,T36,2,2,D42
+J2,109,False,False,False,,T36-SPI2-CS_,T36,2,2,D28
+J2,110,False,False,False,,GND,,0,0,
