@@ -22,7 +22,7 @@ As a result, we need a reliable way to cross reference nets across board revisio
 
 ## Identifying Differences and Conflicts Across Board Types, Board Revs, and Devices
 
-![image-20250929142416009](C:\Users\email\AppData\Roaming\Typora\typora-user-images\image-20250929142416009.png)
+![](xref_flow.png)
 The easiest way I found to compare J1 and J2 connections, as well as system resources connected to certain nets was to:
 
 1. Export Schematic Net Lists from Altium
